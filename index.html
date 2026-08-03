@@ -1,0 +1,567 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Amirthavanan | AI Engineer | Generative AI | Machine Learning | Agentic AI</title>
+<meta name="description" content="AI Engineer specializing in Machine Learning, Generative AI, Agentic AI, RAG, LangChain, FastAPI, Azure Machine Learning and Production AI Systems.">
+<meta property="og:title" content="Amirthavanan | AI Engineer">
+<meta property="og:description" content="AI Engineer specializing in Machine Learning, Generative AI, Agentic AI, RAG, LangChain, FastAPI and Production AI Systems.">
+<meta property="og:type" content="website">
+<script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+<!-- Favicon -->
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ccircle cx='50' cy='50' r='45' fill='%23050505' stroke='%234F8CFF' stroke-width='4'/%3E%3Ctext x='50' y='65' font-size='45' text-anchor='middle' fill='%2300D4FF' font-family='sans-serif'%3EA%3C/text%3E%3C/svg%3E">
+
+<!-- Fonts -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+
+<!-- Bootstrap -->
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css">
+
+<!-- AOS scroll animation -->
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/aos@2.3.1/dist/aos.css">
+
+<!-- Custom styles -->
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- Loading Screen -->
+<div id="loader">
+  <div class="loader-ring"></div>
+  <div class="loader-text">AMIRTHAVANAN<span class="loader-dot">.</span>AI</div>
+</div>
+
+<!-- Cursor Glow -->
+<div class="cursor-glow" id="cursorGlow"></div>
+
+<!-- Scroll Progress -->
+<div class="scroll-progress" id="scrollProgress"></div>
+
+<!-- Neural network canvas background (global, behind everything) -->
+<canvas id="neuralCanvas"></canvas>
+
+<!-- NAVBAR -->
+<nav class="navbar navbar-expand-lg fixed-top glass-nav" id="mainNav">
+  <div class="container">
+    <a class="navbar-brand" href="#hero">AMIRTHAVANAN<span class="accent-dot">.</span></a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu">
+      <i class="bi bi-list text-white fs-2"></i>
+    </button>
+    <div class="collapse navbar-collapse justify-content-end" id="navMenu">
+      <ul class="navbar-nav align-items-lg-center gap-lg-2">
+        <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+        <li class="nav-item"><a class="nav-link" href="#stack">Stack</a></li>
+        <li class="nav-item"><a class="nav-link" href="#projects">Projects</a></li>
+        <li class="nav-item"><a class="nav-link" href="#experience">Experience</a></li>
+        <li class="nav-item"><a class="nav-link" href="#education">Education</a></li>
+        <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+        <li class="nav-item">
+          <button id="themeToggle" class="btn btn-glass btn-sm rounded-circle" aria-label="Toggle light/dark theme" style="width:38px;height:38px;">
+            <i class="bi bi-moon-stars-fill" id="themeIcon"></i>
+          </button>
+        </li>
+        <li class="nav-item ms-lg-2">
+          <a href="assets/Amirthavanan_AIML.pdf" class="btn btn-gradient-outline btn-sm" download>
+            <i class="bi bi-download me-1"></i> Resume
+          </a>
+        </li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- ============ 1. HERO ============ -->
+<header id="hero" class="hero-section d-flex align-items-center">
+  <div class="container position-relative z-2">
+    <div class="row align-items-center gy-5">
+      <div class="col-lg-7" data-aos="fade-up">
+        <p class="eyebrow mb-3"><span class="pulse-dot"></span> OPEN TO WORK &mdash; CHENNAI · HYDERABAD · BENGALURU · REMOTE</p>
+        <h1 class="hero-name mb-2">AMIRTHAVANAN <span class="gradient-text">N</span></h1>
+        <h2 class="hero-title mb-4">
+          <span id="typed-titles" class="gradient-text"></span>
+        </h2>
+        <p class="hero-desc mb-4">
+          MBA in Marketing &amp; Business Analytics, BCA in Web Application Development &mdash;
+          building production-grade AI systems where data science, GenAI and backend engineering meet.
+          RAG pipelines, agentic platforms, and predictive models designed to solve real business problems.
+        </p>
+        <div class="d-flex flex-wrap gap-3 mb-4">
+          <a href="assets/Amirthavanan_AIML.pdf" download class="btn btn-gradient btn-lg">
+            <i class="bi bi-download me-2"></i>Download Resume
+          </a>
+          <a href="#projects" class="btn btn-glass btn-lg">
+            <i class="bi bi-grid-3x3-gap me-2"></i>View Projects
+          </a>
+          <a href="#contact" class="btn btn-outline-glow btn-lg">
+            <i class="bi bi-chat-dots me-2"></i>Let's Connect
+          </a>
+        </div>
+        <div class="social-row">
+          <a href="https://www.linkedin.com/in/amirthavanan/" target="_blank" aria-label="LinkedIn"><i class="bi bi-linkedin"></i></a>
+          <a href="https://github.com/Amirthavanan" target="_blank" aria-label="GitHub"><i class="bi bi-github"></i></a>
+          <a href="mailto:amirthavanan123@gmail.com" aria-label="Email"><i class="bi bi-envelope-fill"></i></a>
+          <!-- <a href="#" target="_blank" aria-label="Medium"><i class="bi bi-medium"></i></a>
+          <a href="#" target="_blank" aria-label="LeetCode"><i class="bi bi-code-slash"></i></a>
+          <a href="#" target="_blank" aria-label="Hugging Face"><i class="bi bi-emoji-smile-fill"></i></a>
+          <a href="#" target="_blank" aria-label="Kaggle"><i class="bi bi-bar-chart-fill"></i></a> -->
+        </div>
+      </div>
+      <div class="col-lg-5 text-center" data-aos="zoom-in" data-aos-delay="150">
+        <div class="avatar-frame mx-auto">
+          <div class="avatar-ring"></div>
+          <div class="avatar-glow"></div>
+          <div class="avatar-inner"><img src="assets/Amirthavanan.png"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <a href="#about" class="scroll-cue" aria-label="Scroll down"><i class="bi bi-chevron-down"></i></a>
+</header>
+
+<!-- ============ 2. ABOUT ============ -->
+<section id="about" class="section">
+  <div class="container">
+    <p class="section-eyebrow" data-aos="fade-up">01 &mdash; ABOUT</p>
+    <h2 class="section-title mb-5" data-aos="fade-up">From Business Analytics to <span class="gradient-text">Building AI Systems</span></h2>
+
+    <div class="row gy-4">
+      <div class="col-lg-7" data-aos="fade-right">
+        <div class="glass-card p-4 p-md-5 h-100">
+          <p class="lead-text">
+            I'm an MBA graduate in Marketing &amp; Business Analytics and a BCA holder in Web Application
+            Development &mdash; a combination that shaped how I approach AI engineering. I don't just train
+            models; I ask what business question they're answering and how the system will actually be used.
+          </p>
+          <p class="body-text">
+            My transition into AI engineering grew out of that analytics foundation: hypothesis testing and
+            segmentation on my MBA research led naturally into machine learning, and my web development
+            background gave me the ability to ship those models as real, deployable systems &mdash; not just
+            notebooks. Today that means building retrieval-augmented generation pipelines, multi-agent
+            platforms, and production APIs with the same rigor I once applied to market research.
+          </p>
+          <p class="body-text mb-0">
+            I'm driven by production-ready AI: systems that are evaluated, documented, deployable, and built
+            to solve a real problem for a real user &mdash; not demos that only work on a happy path.
+          </p>
+        </div>
+      </div>
+      <div class="col-lg-5" data-aos="fade-left">
+        <div class="glass-card p-4 h-100">
+          <div class="mb-4">
+            <p class="mini-label"><i class="bi bi-bullseye me-2"></i>MISSION</p>
+            <p class="body-text mb-0">Turn messy, real-world data into dependable AI systems that people can trust in production.</p>
+          </div>
+          <div class="mb-4">
+            <p class="mini-label"><i class="bi bi-eye-fill me-2"></i>VISION</p>
+            <p class="body-text mb-0">Become an AI/ML engineer known for shipping agentic systems that are as reliable as they are intelligent.</p>
+          </div>
+          <div>
+            <p class="mini-label"><i class="bi bi-signpost-split-fill me-2"></i>CAREER GOAL</p>
+            <p class="body-text mb-0">Grow into a Data Scientist / AI Engineer role where analytics thinking and GenAI engineering compound each other.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Mini timeline -->
+    <div class="mt-5" data-aos="fade-up">
+      <div class="mini-timeline">
+        <div class="mini-tl-item">
+          <span class="mini-tl-dot"></span>
+          <p class="mini-tl-year">2020&ndash;2023</p>
+          <p class="mini-tl-label">BCA &mdash; Web Application Development</p>
+        </div>
+        <div class="mini-tl-item">
+          <span class="mini-tl-dot"></span>
+          <p class="mini-tl-year">2023&ndash;2025</p>
+          <p class="mini-tl-label">MBA &mdash; Marketing &amp; Business Analytics</p>
+        </div>
+        <div class="mini-tl-item">
+          <span class="mini-tl-dot"></span>
+          <p class="mini-tl-year">2025&ndash;now</p>
+          <p class="mini-tl-label">Building production-grade AI systems</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 3. AI TECH STACK ============ -->
+<section id="stack" class="section section-alt">
+  <div class="container">
+    <p class="section-eyebrow" data-aos="fade-up">02 &mdash; TECH STACK</p>
+    <h2 class="section-title mb-5" data-aos="fade-up">Tools I Build <span class="gradient-text">Production AI</span> With</h2>
+
+    <div class="stack-tabs mb-4" data-aos="fade-up">
+      <button class="stack-tab active" data-cat="all">All</button>
+      <button class="stack-tab" data-cat="lang">Languages</button>
+      <button class="stack-tab" data-cat="ml">Machine Learning</button>
+      <button class="stack-tab" data-cat="genai">Generative &amp; Agentic AI</button>
+      <button class="stack-tab" data-cat="backend">Backend</button>
+      <button class="stack-tab" data-cat="data">Databases</button>
+      <button class="stack-tab" data-cat="deploy">Deployment</button>
+      <button class="stack-tab" data-cat="front">Frontend</button>
+      <button class="stack-tab" data-cat="analytics">Analytics</button>
+    </div>
+
+    <div class="row g-3" id="stackGrid"><!-- injected by JS --></div>
+  </div>
+</section>
+
+<!-- ============ 4. FEATURED PROJECTS ============ -->
+<section id="projects" class="section">
+  <div class="container">
+    <p class="section-eyebrow" data-aos="fade-up">03 &mdash; PROJECTS</p>
+    <h2 class="section-title mb-5" data-aos="fade-up">Featured <span class="gradient-text">AI Projects</span></h2>
+
+    <div class="row g-4" id="projectsGrid"><!-- injected by JS --></div>
+  </div>
+</section>
+
+<!-- ============ 5. ARCHITECTURE SHOWCASE ============ -->
+<section id="architecture" class="section section-alt">
+  <div class="container">
+    <p class="section-eyebrow" data-aos="fade-up">04 &mdash; ARCHITECTURE</p>
+    <h2 class="section-title mb-5" data-aos="fade-up">How the <span class="gradient-text">Systems Are Wired</span></h2>
+
+    <div class="row g-4">
+      <div class="col-lg-6" data-aos="fade-up">
+        <div class="glass-card p-4 h-100">
+          <h5 class="arch-title"><i class="bi bi-diagram-3-fill me-2"></i>Production-Grade RAG Pipeline</h5>
+          <div class="arch-flow">
+            <div class="arch-node">PDF</div>
+            <div class="arch-arrow">↓</div>
+            <div class="arch-node">Chunking</div>
+            <div class="arch-arrow">↓</div>
+            <div class="arch-node">Embeddings</div>
+            <div class="arch-arrow">↓</div>
+            <div class="arch-node">FAISS</div>
+            <div class="arch-arrow">↓</div>
+            <div class="arch-node">BM25</div>
+            <div class="arch-arrow">↓</div>
+            <div class="arch-node">Hybrid Retriever + Reranker</div>
+            <div class="arch-arrow">↓</div>
+            <div class="arch-node">Llama 3 (Ollama)</div>
+            <div class="arch-arrow">↓</div>
+            <div class="arch-node arch-node-final">Response</div>
+          </div>
+        </div>
+      </div>
+      <div class="col-lg-6" data-aos="fade-up" data-aos-delay="150">
+        <div class="glass-card p-4 h-100">
+          <h5 class="arch-title"><i class="bi bi-diagram-3-fill me-2"></i>Multi-Agent HR Recruitment Platform</h5>
+          <div class="arch-flow">
+            <div class="arch-node">User</div>
+            <div class="arch-arrow">↓</div>
+            <div class="arch-node">React / TypeScript Frontend</div>
+            <div class="arch-arrow">↓</div>
+            <div class="arch-node">FastAPI</div>
+            <div class="arch-arrow">↓</div>
+            <div class="arch-node">LangGraph AI Agents</div>
+            <div class="arch-arrow">↓</div>
+            <div class="arch-node">MySQL 8 + pgvector</div>
+            <div class="arch-arrow">↓</div>
+            <div class="arch-node">Redis + Celery</div>
+            <div class="arch-arrow">↓</div>
+            <div class="arch-node arch-node-final">Response</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 6. EXPERIENCE ============ -->
+<section id="experience" class="section">
+  <div class="container">
+    <p class="section-eyebrow" data-aos="fade-up">05 &mdash; EXPERIENCE</p>
+    <h2 class="section-title mb-5" data-aos="fade-up">Where I've <span class="gradient-text">Applied This</span></h2>
+
+    <div class="timeline">
+      <div class="timeline-item" data-aos="fade-up">
+        <div class="timeline-dot"></div>
+        <div class="glass-card p-4">
+          <div class="d-flex justify-content-between flex-wrap gap-2 mb-2">
+            <h5 class="mb-0">Data Analytics Intern</h5>
+            <span class="badge-pill">Future Interns &middot; Bengaluru</span>
+          </div>
+          <ul class="exp-list mb-0">
+            <li>Built and maintained Power BI dashboards for stakeholder reporting.</li>
+            <li>Wrote SQL queries for data extraction, validation, and cleaning.</li>
+            <li>Automated recurring data-validation checks with Python.</li>
+          </ul>
+        </div>
+      </div>
+      <div class="timeline-item" data-aos="fade-up" data-aos-delay="150">
+        <div class="timeline-dot"></div>
+        <div class="glass-card p-4">
+          <div class="d-flex justify-content-between flex-wrap gap-2 mb-2">
+            <h5 class="mb-0">Market Researcher</h5>
+            <span class="badge-pill">Gibraltar Technologies LLC &middot; Remote / Dubai</span>
+          </div>
+          <ul class="exp-list mb-0">
+            <li>Conducted market research supporting product and business decisions.</li>
+            <li>Synthesized findings into structured reports for stakeholders.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 7. CERTIFICATIONS ============ -->
+<section id="certifications" class="section section-alt">
+  <div class="container">
+    <p class="section-eyebrow" data-aos="fade-up">06 &mdash; CERTIFICATIONS</p>
+    <h2 class="section-title mb-5" data-aos="fade-up">Verified <span class="gradient-text">Credentials</span></h2>
+    <div class="row g-4">
+      <div class="col-md-4" data-aos="fade-up">
+        <div class="glass-card cert-card p-4 text-center h-100">
+          <i class="bi bi-patch-check-fill cert-icon"></i>
+          <h5 class="mb-1">PL-300</h5>
+          <p class="mini-label mb-0">Microsoft Power BI Data Analyst</p>
+        </div>
+      </div>
+      <div class="col-md-4" data-aos="fade-up" data-aos-delay="100">
+        <div class="glass-card cert-card p-4 text-center h-100 cert-placeholder">
+          <i class="bi bi-hourglass-split cert-icon"></i>
+          <h5 class="mb-1">In Progress</h5>
+          <p class="mini-label mb-0">Next certification &mdash; coming soon</p>
+        </div>
+      </div>
+      <div class="col-md-4" data-aos="fade-up" data-aos-delay="200">
+        <div class="glass-card cert-card p-4 text-center h-100 cert-placeholder">
+          <i class="bi bi-plus-circle-dotted cert-icon"></i>
+          <h5 class="mb-1">Reserved</h5>
+          <p class="mini-label mb-0">Future certification slot</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 8. EDUCATION ============ -->
+<section id="education" class="section">
+  <div class="container">
+    <p class="section-eyebrow" data-aos="fade-up">07 &mdash; EDUCATION</p>
+    <h2 class="section-title mb-5" data-aos="fade-up">Academic <span class="gradient-text">Foundation</span></h2>
+
+    <div class="timeline">
+      <div class="timeline-item" data-aos="fade-up">
+        <div class="timeline-dot"></div>
+        <div class="glass-card p-4">
+          <div class="d-flex justify-content-between flex-wrap gap-2 mb-2">
+            <h5 class="mb-0">MBA &mdash; Marketing &amp; Business Analytics</h5>
+            <span class="badge-pill">2023&ndash;2025</span>
+          </div>
+          <p class="body-text mb-2">B.S. Abdur Rahman Crescent Institute of Science &amp; Technology</p>
+          <p class="mini-label mb-1">Relevant coursework</p>
+          <p class="body-text mb-0">Business Analytics, Marketing Research, Statistics for Decision-Making, Consumer Behavior</p>
+        </div>
+      </div>
+      <div class="timeline-item" data-aos="fade-up" data-aos-delay="150">
+        <div class="timeline-dot"></div>
+        <div class="glass-card p-4">
+          <div class="d-flex justify-content-between flex-wrap gap-2 mb-2">
+            <h5 class="mb-0">BCA &mdash; Web Application Development</h5>
+            <span class="badge-pill">2020&ndash;2023</span>
+          </div>
+          <p class="body-text mb-2">B.S. Abdur Rahman Crescent Institute of Science &amp; Technology</p>
+          <p class="mini-label mb-1">Relevant coursework</p>
+          <p class="body-text mb-0">Data Structures, Database Systems, Web Development, Programming Fundamentals</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 9. SKILLS RADAR ============ -->
+<section id="skills-radar" class="section section-alt">
+  <div class="container">
+    <p class="section-eyebrow" data-aos="fade-up">08 &mdash; SKILLS</p>
+    <h2 class="section-title mb-5" data-aos="fade-up">Capability <span class="gradient-text">Radar</span></h2>
+    <div class="row justify-content-center">
+      <div class="col-lg-8" data-aos="zoom-in">
+        <div class="glass-card p-4 p-md-5">
+          <canvas id="radarChart" height="320"></canvas>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 10. GITHUB STATS ============ -->
+<section id="github" class="section">
+  <div class="container">
+    <p class="section-eyebrow" data-aos="fade-up">09 &mdash; GITHUB</p>
+    <h2 class="section-title mb-5" data-aos="fade-up">Building in the <span class="gradient-text">Open</span></h2>
+    <div class="row g-4" id="githubStats" data-aos="fade-up">
+      <div class="col-6 col-md-3">
+        <div class="glass-card p-4 text-center stat-card">
+          <p class="stat-num" id="gh-repos">&mdash;</p>
+          <p class="mini-label mb-0">Public Repos</p>
+        </div>
+      </div>
+      <div class="col-6 col-md-3">
+        <div class="glass-card p-4 text-center stat-card">
+          <p class="stat-num" id="gh-followers">&mdash;</p>
+          <p class="mini-label mb-0">Followers</p>
+        </div>
+      </div>
+      <div class="col-6 col-md-3">
+        <div class="glass-card p-4 text-center stat-card">
+          <p class="stat-num" id="gh-following">&mdash;</p>
+          <p class="mini-label mb-0">Following</p>
+        </div>
+      </div>
+      <div class="col-6 col-md-3">
+        <div class="glass-card p-4 text-center stat-card">
+          <p class="stat-num" id="gh-gists">&mdash;</p>
+          <p class="mini-label mb-0">Gists</p>
+        </div>
+      </div>
+    </div>
+    <p class="text-center mini-label mt-3" id="ghNote">Enter a GitHub username in <code>js/script.js</code> (GITHUB_USERNAME) to pull live stats.</p>
+  </div>
+</section>
+
+============ 11. TESTIMONIALS ============
+<section id="testimonials" class="section section-alt">
+  <div class="container">
+    <p class="section-eyebrow" data-aos="fade-up">10 &mdash; TESTIMONIALS</p>
+    <h2 class="section-title mb-5" data-aos="fade-up">What Collaborators <span class="gradient-text">Say</span></h2>
+    <div class="row g-4">
+      <div class="col-md-4" data-aos="fade-up">
+        <div class="glass-card p-4 h-100 testimonial-card placeholder-card">
+          <i class="bi bi-quote quote-icon"></i>
+          <p class="body-text">Testimonial placeholder &mdash; reserved for feedback from a manager, mentor, or collaborator.</p>
+          <p class="mini-label mb-0">&mdash; Awaiting real testimonial</p>
+        </div>
+      </div>
+      <div class="col-md-4" data-aos="fade-up" data-aos-delay="100">
+        <div class="glass-card p-4 h-100 testimonial-card placeholder-card">
+          <i class="bi bi-quote quote-icon"></i>
+          <p class="body-text">Testimonial placeholder &mdash; reserved for feedback from a manager, mentor, or collaborator.</p>
+          <p class="mini-label mb-0">&mdash; Awaiting real testimonial</p>
+        </div>
+      </div>
+      <div class="col-md-4" data-aos="fade-up" data-aos-delay="200">
+        <div class="glass-card p-4 h-100 testimonial-card placeholder-card">
+          <i class="bi bi-quote quote-icon"></i>
+          <p class="body-text">Testimonial placeholder &mdash; reserved for feedback from a manager, mentor, or collaborator.</p>
+          <p class="mini-label mb-0">&mdash; Awaiting real testimonial</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 12. BLOG ============ -->
+<section id="blog" class="section">
+  <div class="container">
+    <p class="section-eyebrow" data-aos="fade-up">11 &mdash; WRITING</p>
+    <h2 class="section-title mb-5" data-aos="fade-up">Notes on <span class="gradient-text">AI Engineering</span></h2>
+    <div class="row g-4">
+      <div class="col-md-4" data-aos="fade-up">
+        <a href="#" class="blog-card glass-card p-4 h-100 d-block text-decoration-none">
+          <span class="mini-label">RAG</span>
+          <h5 class="mt-2">Hybrid Retrieval: Why FAISS Alone Isn't Enough</h5>
+          <p class="body-text mb-0">Notes on combining dense and sparse retrieval with cross-encoder reranking.</p>
+        </a>
+      </div>
+      <div class="col-md-4" data-aos="fade-up" data-aos-delay="100">
+        <a href="#" class="blog-card glass-card p-4 h-100 d-block text-decoration-none">
+          <span class="mini-label">AGENTIC AI</span>
+          <h5 class="mt-2">Designing Multi-Agent Systems with LangGraph</h5>
+          <p class="body-text mb-0">Lessons from building a seven-role RBAC recruitment platform.</p>
+        </a>
+      </div>
+      <div class="col-md-4" data-aos="fade-up" data-aos-delay="200">
+        <a href="#" class="blog-card glass-card p-4 h-100 d-block text-decoration-none">
+          <span class="mini-label">PROMPT ENGINEERING</span>
+          <h5 class="mt-2">From Analyst to AI Engineer: What Actually Transfers</h5>
+          <p class="body-text mb-0">How MBA-level statistical thinking shapes better model evaluation.</p>
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 13. CONTACT ============ -->
+<section id="contact" class="section section-alt">
+  <div class="container">
+    <p class="section-eyebrow" data-aos="fade-up">12 &mdash; CONTACT</p>
+    <h2 class="section-title mb-5" data-aos="fade-up">Let's Build Something <span class="gradient-text">Intelligent</span></h2>
+
+    <div class="row g-4">
+      <div class="col-lg-5" data-aos="fade-right">
+        <div class="glass-card p-4 h-100">
+          <p class="mini-label"><i class="bi bi-geo-alt-fill me-2"></i>LOCATION</p>
+          <p class="body-text">Chennai, Tamil Nadu, India</p>
+          <p class="mini-label"><i class="bi bi-circle-fill text-success me-2" style="font-size:.5rem;"></i>AVAILABILITY</p>
+          <p class="body-text">Open to Data Scientist, AI/ML Engineer, Business Analyst &amp; Data Analyst roles</p>
+          <p class="mini-label"><i class="bi bi-envelope-fill me-2"></i>EMAIL</p>
+          <p class="body-text"><a href="mailto:amirthavanan@example.com" class="link-plain">amirthavanan@example.com</a></p>
+          <div class="social-row mt-4">
+            <a href="https://www.linkedin.com/in/amirthavanan/" target="_blank" aria-label="LinkedIn"><i class="bi bi-linkedin"></i></a>
+            <a href="https://github.com/Amirthavanan" target="_blank" aria-label="GitHub"><i class="bi bi-github"></i></a>
+          <a href="mailto:amirthavanan123@gmail.com" aria-label="Email"><i class="bi bi-envelope-fill"></i></a>
+          </div>
+        </div>
+      </div>
+      <div class="col-lg-7" data-aos="fade-left">
+        <form class="glass-card p-4 p-md-5" id="contactForm">
+          <div class="row g-3">
+            <div class="col-md-6">
+              <label class="form-label">Name</label>
+              <input type="text" class="form-control glass-input" required>
+            </div>
+            <div class="col-md-6">
+              <label class="form-label">Email</label>
+              <input type="email" class="form-control glass-input" required>
+            </div>
+            <div class="col-12">
+              <label class="form-label">Message</label>
+              <textarea class="form-control glass-input" rows="5" required></textarea>
+            </div>
+            <div class="col-12">
+              <button type="submit" class="btn btn-gradient btn-lg w-100" id="sendBtn">
+                <span id="sendBtnText"><i class="bi bi-send-fill me-2"></i>Send Message</span>
+              </button>
+              <p class="mini-label mt-2 mb-0" id="formNote">Wire this form to EmailJS or your backend of choice &mdash; see js/script.js.</p>
+            </div>
+          </div>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 14. FOOTER ============ -->
+<footer class="footer">
+  <div class="container text-center">
+    <p class="footer-quote">"Designed with AI. Built with HTML, CSS &amp; Bootstrap."</p>
+    <div class="social-row justify-content-center mb-3">
+      <a href="https://www.linkedin.com/in/amirthavanan/" target="_blank" aria-label="LinkedIn"><i class="bi bi-linkedin"></i></a>
+      <a href="https://github.com/Amirthavanan" target="_blank" aria-label="GitHub"><i class="bi bi-github"></i></a>
+      <a href="mailto:amirthavanan@example.com" aria-label="Email"><i class="bi bi-envelope-fill"></i></a>
+      <!-- <a href="#" target="_blank" aria-label="Medium"><i class="bi bi-medium"></i></a> -->
+      <a href="assets/Amirthavanan_AIML.pdf" download aria-label="Resume"><i class="bi bi-file-earmark-arrow-down-fill"></i></a>
+    </div>
+    <p class="mini-label mb-0">&copy; <span id="year"></span> Amirthavanan N All rights reserved.</p>
+  </div>
+</footer>
+
+<button id="backToTop" aria-label="Back to top"><i class="bi bi-arrow-up"></i></button>
+
+<!-- Scripts -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/aos@2.3.1/dist/aos.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/typed.js@2.1.0/dist/typed.umd.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.4/dist/chart.umd.min.js"></script>
+<script src="js/script.js"></script>
+</body>
+</html>
