@@ -1521,6 +1521,10 @@ const projects = [
 
 const projectsGrid = document.getElementById("projectsGrid");
 projects.forEach((p, i) => {
+  const githubLink = p.github && p.github !== "#" ? `<a href="${p.github}" target="_blank"><i class="bi bi-github"></i> Code</a>` : "";
+  const demoLink = p.demo && p.demo !== "#" ? `<a href="${p.demo}" target="_blank"><i class="bi bi-box-arrow-up-right"></i> Demo</a>` : "";
+  const linksContainer = (githubLink || demoLink) ? `<div class="project-links d-flex gap-3 mb-1">${githubLink}${demoLink}</div>` : "";
+
   const col = document.createElement("div");
   col.className = "col-lg-6";
   col.setAttribute("data-aos", "fade-up");
@@ -1535,10 +1539,7 @@ projects.forEach((p, i) => {
         <i class="bi bi-cpu-fill" style="font-size:1.6rem;color:var(--accent);"></i>
       </div>
       <div class="mb-3">${p.tech.map((t) => `<span class="tech-chip">${t}</span>`).join("")}</div>
-      <div class="project-links d-flex gap-3 mb-1">
-        <a href="${p.github}" target="_blank"><i class="bi bi-github"></i> Code</a>
-        <a href="${p.demo}" target="_blank"><i class="bi bi-box-arrow-up-right"></i> Demo</a>
-      </div>
+      ${linksContainer}
       <button class="case-toggle" type="button">
         <i class="bi bi-chevron-down"></i> View case study
       </button>
