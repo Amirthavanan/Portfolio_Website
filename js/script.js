@@ -294,7 +294,7 @@ const projects = [
     tagline: "Hybrid retrieval with cross-encoder reranking",
     tech: ["FastAPI", "LangChain", "FAISS", "BM25", "Ollama / Llama 3", "Streamlit", "Docker"],
     github: "https://github.com/Amirthavanan/production-rag-application",
-    // demo: "#",
+    demo: "https://appuction-rag-application-6ktoydvhiteyz37o47s6j5.streamlit.app/",
     challenge: "Pure dense retrieval missed keyword-exact matches; pure keyword search missed semantic matches.",
     solution: "Combined FAISS dense retrieval with BM25 sparse retrieval, then reranked candidates with a cross-encoder before passing context to Llama 3 via Ollama.",
     learning: "Retrieval quality, not model size, is usually the bottleneck in RAG systems — evaluation harnesses matter as much as the pipeline itself.",
