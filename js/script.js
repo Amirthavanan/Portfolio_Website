@@ -320,6 +320,16 @@ const projects = [
     learning: "A model's business value depends on whether its assumptions actually hold, not just its test-set score.",
   },
   {
+    title: "Email Spam Detection",
+    tagline: "Classification with Logistic Regression & Naive Bayes",
+    tech: ["Python", "scikit-learn", "NLTK", "Joblib", "Streamlit", "Pandas", "Numpy", "Github"],
+    github: "https://github.com/Amirthavanan/Spam_detector/tree/main",
+    demo: "https://spamdetector-bskx5deapqnxpghyywzvj8.streamlit.app/",
+    challenge: "Ensuring consistent text preprocessing and model deployment without runtime dependency issues",
+    solution: "Standardized the preprocessing pipeline, serialized the trained model and TF-IDF vectorizer using Joblib, and resolved deployment dependencies to enable reliable real-time predictions in the Streamlit application.",
+    learning: "Learned how to build, evaluate, and deploy an end-to-end NLP-based spam email classifier using TF-IDF, Logistic Regression, and Streamlit while ensuring consistent preprocessing and reliable real-time predictions.",
+  },
+  {
     title: "Customer Preferences: Authorized vs. Unauthorized Two-Wheeler Service Centers",
     tagline: "MBA research — segmentation + predictive modeling on primary data",
     tech: ["K-Means Clustering", "Logistic Regression", "Survey Design", "Statistics"],
